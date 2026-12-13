@@ -1,0 +1,23 @@
+name: binance_agentic_bsc_operations
+title: Binance Agentic Wallet and BSC Token Operations
+description: Claim, mint, transfer and verify tokens through a Binance agentic wallet on BNB Chain, capturing the transaction hash at submission.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 day window, later Binance and BSC runs sign through the baw command line path when devMode is enabled instead of telling the user to connect the wallet on the target site, verify pairing, eligibility, paid gate and BNB balance before a time-boxed window, and show no case where a sniper runs at the window with an unmet gate or a lapsed pairing first reported only after the user asks.
+    window_days: 14
+  rationale: The skill stated lugas.ai signs only through the agcc.fun preview path, but Claf Eye (tx 0x19c12aff291685f0ff6850ce7ffceacd8e113b7561546d6573e1ae8d90bfe0e2) and Agent Cards (tx 0xdebb577644716ac867eb630cf508d06f918b02626fea16a9ad7eb97a9582b24f) were both minted through the baw command line path, so the agcc.fun only rule is now wrong. The BAGENT sniper run 92db86d1-c4c5-44d0-b800-b841c52f51ba caught the 07:00:06 WIB opening but made no claim because lugas.ai was not connected to bagent.club and the quote required 5 paid shares that lugas.ai did not hold, and the user corrected the agent that it must connect and execute itself instead of telling the user to connect. The skill had no preflight check for pairing, devMode, site eligibility, paid gate or BNB balance before a time-boxed window. This update replaces the agcc.fun only signer rule with the verified baw path and adds that preflight.
+  evidence_handles:
+  - 92db86d1-c4c5-44d0-b800-b841c52f51ba
+  - scheduler_job:bagent-sniper-2026-11-11
+  - scheduler_job:bagent-connect-reminder-2026-11-11
+  - 0x19c12aff291685f0ff6850ce7ffceacd8e113b7561546d6573e1ae8d90bfe0e2
+  - 0xdebb577644716ac867eb630cf508d06f918b02626fea16a9ad7eb97a9582b24f
+  needs_review: false
+  review_after: 2026-11-25T06:27:33.204157+00:00
+  reviewed_at: 2026-11-11T06:27:33.204157+00:00
+  run_id: sirun_85e31dbb568d411ca3111f774a0cbbb1
